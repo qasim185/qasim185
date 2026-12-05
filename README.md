@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0c2444,100:06b6d4&height=210&section=header&text=Muhammad%20Qasim%20Ayaz&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AR%2FVR%20%E2%80%A2%20Digital%20Twins%20%E2%80%A2%20Game%20Development%20%E2%80%A2%203D%20CAD%20%26%20Technical%20Art&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Muhammad Qasim Ayaz — AR/VR, Digital Twins & Game Developer" />
+<!-- Hero Banner (Self-Hosted SVG for 100% Reliability on GitHub) -->
+<img src="assets/banner.svg" width="100%" alt="Muhammad Qasim Ayaz — AR/VR, Digital Twins & Game Developer" />
 
 [![Portfolio](https://img.shields.io/badge/Live%20Portfolio-qasim--xr--portfolio.vercel.app-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://qasim-xr-portfolio.vercel.app)
 [![Resume](https://img.shields.io/badge/ATS%20Resume-Download%20PDF-1A3A6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://qasim-xr-portfolio.vercel.app/assets/resume/Muhammad_Qasim_ATS_Resume_A4.pdf)
