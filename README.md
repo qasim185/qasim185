@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Hero Banner (Self-Hosted SVG for 100% Reliability on GitHub) -->
-<img src="assets/banner.svg" width="100%" alt="Muhammad Qasim Ayaz — AR/VR, Digital Twins & Game Developer" />
-
 [![Portfolio](https://img.shields.io/badge/Live%20Portfolio-qasim--xr--portfolio.vercel.app-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://qasim-xr-portfolio.vercel.app)
 [![Resume](https://img.shields.io/badge/ATS%20Resume-Download%20PDF-1A3A6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://qasim-xr-portfolio.vercel.app/assets/resume/Muhammad_Qasim_ATS_Resume_A4.pdf)
 [![Email](https://img.shields.io/badge/Email-Kqa185%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Kqa185@gmail.com)
