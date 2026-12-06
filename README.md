@@ -15,7 +15,7 @@ I'm a **Computer Science graduate (BSCS, 3.30 CGPA)** specializing in **AR/VR En
 
 - **Real-Time XR & Game Engines:** Building production 6-DoF Augmented Reality, exploded CAD assemblies, and interactive simulations in **Unity 6 (URP, AR Foundation, Google ARCore)** and **Unreal Engine 5 (C++, Blueprints, MetaHuman, Convai AI)**.
 - **3D Hard-Surface & Look-Dev Pipeline:** Authoring precision mechanical/architectural assets across **Plasticity 3D**, **Blender**, **Substance Painter**, Fusion 360, AutoCAD, 3ds Max, and Quixel Bridge.
-- **Systems-Grounded Engineering:** Backed by **9+ years of hands-on PC hardware diagnostics** and **Figma UI/UX design**, giving my digital twins physical authenticity and clean spatial UX.
+- **Systems & Spatial UI Grounding:** Backed by **Figma UI/UX design** and **5+ years of PC hardware & systems knowledge**, giving my digital twins physical authenticity and clean spatial UX.
 - **Open To:** Junior **AR/VR Developer**, **Unity / Unreal Developer**, **Digital Twin Engineer**, **3D Technical Artist**, and **Engineering Internships** (Remote & Relocation Ready).
 
 ---
